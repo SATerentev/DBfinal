@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="802" viewBox="0 0 1320 802" font-family="Arial, sans-serif">
+  <rect width="1320" height="802" x="0" y="0" fill="#FFFFFF" />
+  <rect x="490" y="282" width="340" height="288" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="490" y="282" width="340" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="311.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Завершённое проживание<title>fact_stay</title>
+  </text>
+  <rect x="491" y="328" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="346.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID проживания<title>fact_stay.stay_id</title>
+  </text>
+  <rect x="491" y="354" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="372.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата выезда<title>fact_stay.checkout_date</title>
+  </text>
+  <rect x="491" y="380" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="398.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID номера<title>fact_stay.room_id</title>
+  </text>
+  <rect x="491" y="406" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="424.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID основного клиента<title>fact_stay.main_client_id</title>
+  </text>
+  <rect x="491" y="432" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="450.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID сотрудника<title>fact_stay.employee_id</title>
+  </text>
+  <rect x="491" y="458" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="476.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Количество ночей<title>fact_stay.nights</title>
+  </text>
+  <rect x="491" y="484" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="502.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Стоимость проживания<title>fact_stay.room_amount</title>
+  </text>
+  <rect x="491" y="510" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="528.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Количество оказанных услуг<title>fact_stay.service_count</title>
+  </text>
+  <rect x="491" y="536" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="554.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Стоимость оказанных услуг<title>fact_stay.service_amount</title>
+  </text>
+  <rect x="490" y="14" width="340" height="184" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="490" y="14" width="340" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="43.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Дата выезда<title>dim_date</title>
+  </text>
+  <rect x="491" y="60" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="78.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">Дата<title>dim_date.calendar_date</title>
+  </text>
+  <rect x="491" y="86" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="104.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Год<title>dim_date.year_no</title>
+  </text>
+  <rect x="491" y="112" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="130.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Квартал<title>dim_date.quarter_no</title>
+  </text>
+  <rect x="491" y="138" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="156.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Месяц<title>dim_date.month_no</title>
+  </text>
+  <rect x="491" y="164" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="182.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">День недели<title>dim_date.iso_weekday</title>
+  </text>
+  <rect x="14" y="334" width="330" height="184" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="14" y="334" width="330" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="363.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Гостиничный номер<title>dim_room</title>
+  </text>
+  <rect x="15" y="380" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="398.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID номера<title>dim_room.room_id</title>
+  </text>
+  <rect x="15" y="406" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="424.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Номер комнаты<title>dim_room.room_number</title>
+  </text>
+  <rect x="15" y="432" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="450.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Этаж<title>dim_room.floor_number</title>
+  </text>
+  <rect x="15" y="458" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="476.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Название категории<title>dim_room.category_name</title>
+  </text>
+  <rect x="15" y="484" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="502.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Максимальное количество проживающих<title>dim_room.capacity</title>
+  </text>
+  <rect x="490" y="656" width="340" height="132" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="490" y="656" width="340" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="685.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Основной клиент<title>dim_client</title>
+  </text>
+  <rect x="491" y="702" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="720.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID клиента<title>dim_client.client_id</title>
+  </text>
+  <rect x="491" y="728" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="746.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Год рождения<title>dim_client.birth_year</title>
+  </text>
+  <rect x="491" y="754" width="338" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="507" y="772.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Гражданство<title>dim_client.citizenship</title>
+  </text>
+  <rect x="976" y="360" width="330" height="132" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="976" y="360" width="330" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="993" y="389.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Сотрудник<title>dim_employee</title>
+  </text>
+  <rect x="977" y="406" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="993" y="424.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID сотрудника<title>dim_employee.employee_id</title>
+  </text>
+  <rect x="977" y="432" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="993" y="450.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ФИО<title>dim_employee.employee_name</title>
+  </text>
+  <rect x="977" y="458" width="328" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="993" y="476.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Должность<title>dim_employee.job_title</title>
+  </text>
+  <path d="M 344 426 L 490 426" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="355" y="417.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="470" y="417.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="417.0" y="430.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Номер</text>
+  <path d="M 660 656 L 660 570" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="671" y="647.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="680" y="587.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="660.0" y="617.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Основной клиент</text>
+  <path d="M 976 426 L 830 426" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="965" y="417.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="850" y="417.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="903.0" y="430.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Заселение</text>
+  <path d="M 660 198 L 660 282" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="671" y="215.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="680" y="273.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="660.0" y="244.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Выезд</text>
+</svg>

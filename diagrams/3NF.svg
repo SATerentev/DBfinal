@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2090" height="1320" viewBox="0 0 2090 1320" font-family="Arial, sans-serif">
+  <rect width="2090" height="1320" x="0" y="0" fill="#FFFFFF" />
+  <rect x="14" y="14" width="404" height="184" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="14" y="14" width="404" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="43.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Категория номера<title>room_categories</title>
+  </text>
+  <rect x="15" y="60" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="78.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID категории<title>room_categories.room_category_id</title>
+  </text>
+  <rect x="15" y="86" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="104.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Название категории<title>room_categories.name</title>
+  </text>
+  <rect x="15" y="112" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="130.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Описание категории<title>room_categories.description</title>
+  </text>
+  <rect x="15" y="138" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="156.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Максимальное количество проживающих<title>room_categories.capacity</title>
+  </text>
+  <rect x="15" y="164" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="182.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Базовая стоимость ночи для категории<title>room_categories.base_night_price</title>
+  </text>
+  <rect x="14" y="288" width="404" height="210" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="14" y="288" width="404" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="317.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Гостиничный номер<title>rooms</title>
+  </text>
+  <rect x="15" y="334" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="352.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID номера<title>rooms.room_id</title>
+  </text>
+  <rect x="15" y="360" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="378.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Номер комнаты<title>rooms.room_number</title>
+  </text>
+  <rect x="15" y="386" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="404.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Этаж<title>rooms.floor_number</title>
+  </text>
+  <rect x="15" y="412" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="430.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Состояние номера<title>rooms.status</title>
+  </text>
+  <rect x="15" y="438" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="456.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID категории<title>rooms.room_category_id</title>
+  </text>
+  <rect x="15" y="464" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="482.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Индивидуальная стоимость ночи (необязательно)<title>rooms.night_price</title>
+  </text>
+  <rect x="14" y="768" width="404" height="392" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="14" y="768" width="404" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="797.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Клиент<title>clients</title>
+  </text>
+  <rect x="15" y="814" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="832.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID клиента<title>clients.client_id</title>
+  </text>
+  <rect x="15" y="840" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="858.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Фамилия<title>clients.last_name</title>
+  </text>
+  <rect x="15" y="866" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="884.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Имя<title>clients.first_name</title>
+  </text>
+  <rect x="15" y="892" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="910.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Отчество<title>clients.middle_name</title>
+  </text>
+  <rect x="15" y="918" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="936.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата рождения<title>clients.birth_date</title>
+  </text>
+  <rect x="15" y="944" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="962.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Гражданство<title>clients.citizenship</title>
+  </text>
+  <rect x="15" y="970" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="988.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Тип удостоверяющего документа<title>clients.document_type</title>
+  </text>
+  <rect x="15" y="996" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="1014.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Серия документа<title>clients.document_series</title>
+  </text>
+  <rect x="15" y="1022" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="1040.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Номер документа<title>clients.document_number</title>
+  </text>
+  <rect x="15" y="1048" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="1066.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата выдачи<title>clients.document_issued_on</title>
+  </text>
+  <rect x="15" y="1074" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="1092.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Кем выдан<title>clients.document_issued_by</title>
+  </text>
+  <rect x="15" y="1100" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="1118.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Телефон<title>clients.phone</title>
+  </text>
+  <rect x="15" y="1126" width="402" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="31" y="1144.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Электронная почта<title>clients.email</title>
+  </text>
+  <rect x="602" y="92" width="358" height="418" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="602" y="92" width="358" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="121.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Бронирование<title>bookings</title>
+  </text>
+  <rect x="603" y="138" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="156.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID бронирования<title>bookings.booking_id</title>
+  </text>
+  <rect x="603" y="164" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="182.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID номера<title>bookings.room_id</title>
+  </text>
+  <rect x="603" y="190" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="208.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID учётной записи администратора<title>bookings.admin_account_id</title>
+  </text>
+  <rect x="603" y="216" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="234.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Фамилия будущего основного клиента<title>bookings.guest_last_name</title>
+  </text>
+  <rect x="603" y="242" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="260.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Имя будущего основного клиента<title>bookings.guest_first_name</title>
+  </text>
+  <rect x="603" y="268" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="286.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Отчество будущего основного клиента<title>bookings.guest_middle_name</title>
+  </text>
+  <rect x="603" y="294" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="312.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Контактный телефон<title>bookings.contact_phone</title>
+  </text>
+  <rect x="603" y="320" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="338.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата и время создания брони<title>bookings.created_at</title>
+  </text>
+  <rect x="603" y="346" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="364.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Планируемые дата и время заезда<title>bookings.planned_check_in</title>
+  </text>
+  <rect x="603" y="372" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="390.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Планируемые дата и время выезда<title>bookings.planned_check_out</title>
+  </text>
+  <rect x="603" y="398" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="416.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Согласованная стоимость ночи<title>bookings.agreed_night_price</title>
+  </text>
+  <rect x="603" y="424" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="442.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Статус бронирования<title>bookings.status</title>
+  </text>
+  <rect x="603" y="450" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="468.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Причина отмены<title>bookings.cancellation_reason</title>
+  </text>
+  <rect x="603" y="476" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="494.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Комментарий<title>bookings.comment</title>
+  </text>
+  <rect x="602" y="655" width="358" height="340" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="602" y="655" width="358" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="684.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Проживание<title>stays</title>
+  </text>
+  <rect x="603" y="701" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="719.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID проживания<title>stays.stay_id</title>
+  </text>
+  <rect x="603" y="727" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="745.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID бронирования (необязательно)<title>stays.booking_id</title>
+  </text>
+  <rect x="603" y="753" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="771.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID номера<title>stays.room_id</title>
+  </text>
+  <rect x="603" y="779" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="797.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID учётной записи администратора<title>stays.admin_account_id</title>
+  </text>
+  <rect x="603" y="805" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="823.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID основного клиента<title>stays.main_client_id</title>
+  </text>
+  <rect x="603" y="831" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="849.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата и время заселения<title>stays.check_in</title>
+  </text>
+  <rect x="603" y="857" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="875.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Ожидаемые дата и время выезда<title>stays.expected_check_out</title>
+  </text>
+  <rect x="603" y="883" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="901.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Фактические дата и время выезда<title>stays.actual_check_out</title>
+  </text>
+  <rect x="603" y="909" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="927.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Согласованная стоимость ночи<title>stays.agreed_night_price</title>
+  </text>
+  <rect x="603" y="935" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="953.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Статус проживания<title>stays.status</title>
+  </text>
+  <rect x="603" y="961" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="979.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Причина завершения<title>stays.completion_reason</title>
+  </text>
+  <rect x="602" y="1095" width="358" height="184" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="602" y="1095" width="358" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="1124.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Проживающий<title>stay_guests</title>
+  </text>
+  <rect x="603" y="1141" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="1159.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID записи проживания клиента<title>stay_guests.stay_guest_id</title>
+  </text>
+  <rect x="603" y="1167" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="1185.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID проживания<title>stay_guests.stay_id</title>
+  </text>
+  <rect x="603" y="1193" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="1211.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID клиента<title>stay_guests.client_id</title>
+  </text>
+  <rect x="603" y="1219" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="1237.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата и время прибытия<title>stay_guests.arrived_at</title>
+  </text>
+  <rect x="603" y="1245" width="356" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="619" y="1263.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата и время выбытия<title>stay_guests.departed_at</title>
+  </text>
+  <rect x="1150" y="196" width="344" height="210" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="1150" y="196" width="344" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="225.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Учётная запись<title>accounts</title>
+  </text>
+  <rect x="1151" y="242" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="260.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID учётной записи<title>accounts.account_id</title>
+  </text>
+  <rect x="1151" y="268" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="286.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID сотрудника<title>accounts.employee_id</title>
+  </text>
+  <rect x="1151" y="294" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="312.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Логин<title>accounts.login</title>
+  </text>
+  <rect x="1151" y="320" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="338.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Хеш пароля<title>accounts.password_hash</title>
+  </text>
+  <rect x="1151" y="346" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="364.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата создания<title>accounts.created_at</title>
+  </text>
+  <rect x="1151" y="372" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="390.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Признак блокировки<title>accounts.is_blocked</title>
+  </text>
+  <rect x="1150" y="701" width="344" height="236" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="1150" y="701" width="344" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="730.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Заказ дополнительной услуги<title>service_orders</title>
+  </text>
+  <rect x="1151" y="747" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="765.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID заказа<title>service_orders.order_id</title>
+  </text>
+  <rect x="1151" y="773" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="791.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID проживания<title>service_orders.stay_id</title>
+  </text>
+  <rect x="1151" y="799" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="817.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID услуги<title>service_orders.service_id</title>
+  </text>
+  <rect x="1151" y="825" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="843.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID учётной записи администратора<title>service_orders.admin_account_id</title>
+  </text>
+  <rect x="1151" y="851" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="869.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата и время оформления заказа<title>service_orders.ordered_at</title>
+  </text>
+  <rect x="1151" y="877" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="895.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Планируемая дата оказания<title>service_orders.planned_date</title>
+  </text>
+  <rect x="1151" y="903" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="921.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Согласованная стоимость услуги<title>service_orders.agreed_price</title>
+  </text>
+  <rect x="1150" y="1095" width="344" height="210" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="1150" y="1095" width="344" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1124.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Дополнительная услуга<title>services</title>
+  </text>
+  <rect x="1151" y="1141" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1159.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID услуги<title>services.service_id</title>
+  </text>
+  <rect x="1151" y="1167" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1185.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Название услуги<title>services.name</title>
+  </text>
+  <rect x="1151" y="1193" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1211.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Описание услуги<title>services.description</title>
+  </text>
+  <rect x="1151" y="1219" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1237.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Стоимость услуги<title>services.price</title>
+  </text>
+  <rect x="1151" y="1245" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1263.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Признак доступности<title>services.is_available</title>
+  </text>
+  <rect x="1151" y="1271" width="342" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1167" y="1289.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID категории услуг<title>services.service_category_id</title>
+  </text>
+  <rect x="1678" y="183" width="398" height="236" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="1678" y="183" width="398" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="212.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Сотрудник<title>employees</title>
+  </text>
+  <rect x="1679" y="229" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="247.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID сотрудника<title>employees.employee_id</title>
+  </text>
+  <rect x="1679" y="255" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="273.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Фамилия<title>employees.last_name</title>
+  </text>
+  <rect x="1679" y="281" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="299.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Имя<title>employees.first_name</title>
+  </text>
+  <rect x="1679" y="307" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="325.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Отчество<title>employees.middle_name</title>
+  </text>
+  <rect x="1679" y="333" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="351.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Должность<title>employees.job_title</title>
+  </text>
+  <rect x="1679" y="359" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="377.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Телефон<title>employees.phone</title>
+  </text>
+  <rect x="1679" y="385" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="403.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Электронная почта<title>employees.email</title>
+  </text>
+  <rect x="1678" y="727" width="398" height="184" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="1678" y="727" width="398" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="756.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Оказание услуги<title>service_fulfillments</title>
+  </text>
+  <rect x="1679" y="773" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="791.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID оказания услуги<title>service_fulfillments.fulfillment_id</title>
+  </text>
+  <rect x="1679" y="799" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="817.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID заказа<title>service_fulfillments.order_id</title>
+  </text>
+  <rect x="1679" y="825" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="843.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Фактическая дата оказания<title>service_fulfillments.provided_on</title>
+  </text>
+  <rect x="1679" y="851" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="869.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Дата и время подтверждения<title>service_fulfillments.confirmed_at</title>
+  </text>
+  <rect x="1679" y="877" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="895.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">ID учётной записи подтвердившего сотрудника<title>service_fulfillments.confirmed_by_account_id</title>
+  </text>
+  <rect x="1678" y="1134" width="398" height="132" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <rect x="1678" y="1134" width="398" height="46" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="1163.8" fill="#000000" text-anchor="start" font-size="20" font-weight="bold">Категория услуг<title>service_categories</title>
+  </text>
+  <rect x="1679" y="1180" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="1198.1" fill="#000000" text-anchor="start" font-size="15" font-weight="bold">ID категории услуг<title>service_categories.service_category_id</title>
+  </text>
+  <rect x="1679" y="1206" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="1224.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Название категории услуг<title>service_categories.name</title>
+  </text>
+  <rect x="1679" y="1232" width="396" height="26" fill="#FFFFFF" stroke="#000000" />
+  <text x="1695" y="1250.1" fill="#000000" text-anchor="start" font-size="15" font-weight="normal">Описание категории услуг<title>service_categories.description</title>
+  </text>
+  <path d="M 216 198 L 216 288" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="227" y="215.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="236" y="279.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="216.0" y="247.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Категория номера</text>
+  <path d="M 418 368 L 602 368" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="429" y="359.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="582" y="359.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="510.0" y="372.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Бронь номера</text>
+  <path d="M 1150 300 L 960 300" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1139" y="291.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="980" y="291.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1055.0" y="304.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Оформление брони</text>
+  <path d="M 1678 300 L 1494 300" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1667" y="291.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1514" y="291.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1586.0" y="304.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Учётные записи</text>
+  <path d="M 315 498 L 315 563 Q 315 573 325 573 L 640 573 Q 650 573 650 583 L 650 655" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="326" y="515.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="670" y="646.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="482.5" y="577.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Проживание в номере</text>
+  <path d="M 781 510 L 781 655" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="801" y="527.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..1</text>
+  <text x="801" y="646.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..1</text>
+  <text x="781.0" y="587.26" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">По брони</text>
+  <path d="M 1198 406 L 1198 563 Q 1198 573 1188 573 L 922 573 Q 912 573 912 583 L 912 655" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1209" y="423.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="932" y="646.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1055.0" y="577.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Заселение</text>
+  <path d="M 1322 406 L 1322 701" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1333" y="423.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1342" y="692.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1322.0" y="558.26" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Оформление заказа</text>
+  <path d="M 1446 406 L 1446 527 Q 1446 537 1456 537 L 1867 537 Q 1877 537 1877 547 L 1877 727" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1457" y="423.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1897" y="718.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1661.5" y="541.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Подтверждение</text>
+  <path d="M 418 850 L 602 850" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="429" y="841.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="582" y="841.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="510.0" y="854.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Основной клиент</text>
+  <path d="M 418 1123 L 602 1123" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="429" y="1114.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="582" y="1114.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="510.0" y="1127.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Заезды клиента</text>
+  <path d="M 781 995 L 781 1095" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="792" y="1012.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="801" y="1086.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="781.0" y="1049.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Проживающие</text>
+  <path d="M 960 820 L 1150 820" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="971" y="811.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1130" y="811.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1055.0" y="824.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Заказы услуг</text>
+  <path d="M 1494 820 L 1678 820" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1505" y="811.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1658" y="811.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..1</text>
+  <text x="1586.0" y="824.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Оказание услуги</text>
+  <path d="M 1322 1095 L 1322 937" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1333" y="1086.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1342" y="954.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1322.0" y="1020.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Услуга</text>
+  <path d="M 1678 1200 L 1494 1200" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="1667" y="1191.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">1</text>
+  <text x="1514" y="1191.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="bold">0..*</text>
+  <text x="1586.0" y="1204.76" fill="#000000" text-anchor="middle" font-size="14" font-weight="normal" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">Категория услуги</text>
+</svg>

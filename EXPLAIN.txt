@@ -1,0 +1,91 @@
+До создания индекса
+Время выполнения, мс: 1.929, 2.063, 5.531, 2.905, 3.165
+План запуска с медианным временем
+
+Subquery Scan on daily_services  (cost=1310.02..1310.51 rows=39 width=67) (actual time=2.854..2.867 rows=32.00 loops=1)
+  Buffers: shared hit=504
+  ->  Sort  (cost=1310.02..1310.12 rows=39 width=68) (actual time=2.852..2.857 rows=32.00 loops=1)
+        Sort Key: ((f.order_id IS NOT NULL)), r.room_number, o.order_id
+        Sort Method: quicksort  Memory: 27kB
+        Buffers: shared hit=504
+        ->  Nested Loop Left Join  (cost=0.72..1308.99 rows=39 width=68) (actual time=1.595..2.809 rows=32.00 loops=1)
+              Buffers: shared hit=504
+              ->  Nested Loop  (cost=0.43..1025.09 rows=39 width=31) (actual time=1.591..2.719 rows=32.00 loops=1)
+                    Join Filter: (v.service_id = o.service_id)
+                    Rows Removed by Join Filter: 83
+                    Buffers: shared hit=438
+                    ->  Nested Loop  (cost=0.43..1020.89 rows=39 width=25) (actual time=1.580..2.669 rows=32.00 loops=1)
+                          Buffers: shared hit=437
+                          ->  Nested Loop  (cost=0.29..1014.62 rows=39 width=29) (actual time=1.578..2.602 rows=32.00 loops=1)
+                                Buffers: shared hit=404
+                                ->  Seq Scan on service_orders o  (cost=0.00..746.83 rows=39 width=29) (actual time=1.570..2.507 rows=32.00 loops=1)
+                                      Filter: (planned_date = '2026-06-15'::date)
+                                      Rows Removed by Filter: 32674
+                                      Buffers: shared hit=338
+                                ->  Index Scan using stays_pkey on stays s  (cost=0.29..6.87 rows=1 width=16) (actual time=0.002..0.002 rows=1.00 loops=32)
+                                      Index Cond: (stay_id = o.stay_id)
+                                      Index Searches: 32
+                                      Buffers: shared hit=66
+                          ->  Index Scan using rooms_pkey on rooms r  (cost=0.14..0.16 rows=1 width=12) (actual time=0.001..0.001 rows=1.00 loops=32)
+                                Index Cond: (room_id = s.room_id)
+                                Index Searches: 32
+                                Buffers: shared hit=33
+                    ->  Materialize  (cost=0.00..1.09 rows=6 width=22) (actual time=0.000..0.001 rows=3.59 loops=32)
+                          Storage: Memory  Maximum Storage: 17kB
+                          Buffers: shared hit=1
+                          ->  Seq Scan on services v  (cost=0.00..1.06 rows=6 width=22) (actual time=0.006..0.007 rows=6.00 loops=1)
+                                Buffers: shared hit=1
+              ->  Index Scan using service_fulfillments_order_id_key on service_fulfillments f  (cost=0.29..7.28 rows=1 width=12) (actual time=0.002..0.002 rows=0.88 loops=32)
+                    Index Cond: (order_id = o.order_id)
+                    Index Searches: 32
+                    Buffers: shared hit=66
+Planning:
+  Buffers: shared hit=32
+Planning Time: 0.305 ms
+Execution Time: 2.905 ms
+
+После создания индекса
+Время выполнения, мс: 0.166, 0.872, 0.808, 0.798, 0.425
+План запуска с медианным временем
+
+Subquery Scan on daily_services  (cost=572.16..572.65 rows=39 width=67) (actual time=0.666..0.695 rows=32.00 loops=1)
+  Buffers: shared hit=171
+  ->  Sort  (cost=572.16..572.26 rows=39 width=68) (actual time=0.664..0.671 rows=32.00 loops=1)
+        Sort Key: ((f.order_id IS NOT NULL)), r.room_number, o.order_id
+        Sort Method: quicksort  Memory: 27kB
+        Buffers: shared hit=171
+        ->  Nested Loop  (cost=1.00..571.13 rows=39 width=68) (actual time=0.099..0.596 rows=32.00 loops=1)
+              Join Filter: (v.service_id = o.service_id)
+              Rows Removed by Join Filter: 83
+              Buffers: shared hit=171
+              ->  Nested Loop  (cost=1.00..566.93 rows=39 width=37) (actual time=0.054..0.463 rows=32.00 loops=1)
+                    Buffers: shared hit=170
+                    ->  Nested Loop Left Join  (cost=0.86..560.67 rows=39 width=41) (actual time=0.048..0.353 rows=32.00 loops=1)
+                          Buffers: shared hit=137
+                          ->  Nested Loop  (cost=0.57..276.77 rows=39 width=29) (actual time=0.031..0.194 rows=32.00 loops=1)
+                                Buffers: shared hit=71
+                                ->  Index Scan using service_orders_planned_date_idx on service_orders o  (cost=0.29..8.97 rows=39 width=29) (actual time=0.018..0.043 rows=32.00 loops=1)
+                                      Index Cond: (planned_date = '2026-06-15'::date)
+                                      Index Searches: 1
+                                      Buffers: shared hit=5
+                                ->  Index Scan using stays_pkey on stays s  (cost=0.29..6.87 rows=1 width=16) (actual time=0.003..0.004 rows=1.00 loops=32)
+                                      Index Cond: (stay_id = o.stay_id)
+                                      Index Searches: 32
+                                      Buffers: shared hit=66
+                          ->  Index Scan using service_fulfillments_order_id_key on service_fulfillments f  (cost=0.29..7.28 rows=1 width=12) (actual time=0.004..0.004 rows=0.88 loops=32)
+                                Index Cond: (order_id = o.order_id)
+                                Index Searches: 32
+                                Buffers: shared hit=66
+                    ->  Index Scan using rooms_pkey on rooms r  (cost=0.14..0.16 rows=1 width=12) (actual time=0.002..0.002 rows=1.00 loops=32)
+                          Index Cond: (room_id = s.room_id)
+                          Index Searches: 32
+                          Buffers: shared hit=33
+              ->  Materialize  (cost=0.00..1.09 rows=6 width=22) (actual time=0.001..0.003 rows=3.59 loops=32)
+                    Storage: Memory  Maximum Storage: 17kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on services v  (cost=0.00..1.06 rows=6 width=22) (actual time=0.034..0.036 rows=6.00 loops=1)
+                          Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=32
+Planning Time: 0.865 ms
+Execution Time: 0.798 ms

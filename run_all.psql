@@ -1,0 +1,10 @@
+\set ON_ERROR_STOP on
+\encoding UTF8
+\pset pager off
+\ir 01_schema.sql
+\ir 01a_demo_data.sql
+\ir 02_monthly_revenue.sql
+\ir 03_service_schedule.sql
+\ir 04_room_ranking.sql
+\ir 05_explain.sql
+\ir 06_star.sql
